@@ -53,3 +53,8 @@ Future Improvements
 Project Status
 
 Working hardware prototype.
+## Project Demo
+
+Watch the working Smart Campus prototype:
+
+[View Project Demo on LinkedIn](https://lnkd.in/p/d_pwDuHP)
