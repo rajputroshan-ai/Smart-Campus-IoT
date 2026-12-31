@@ -13,12 +13,11 @@ An **ESP32-based Smart Campus prototype** built to demonstrate real-time automat
 
 ---
 
-## 📸 Hardware Prototype Preview
+## 📸 Hardware & Dashboard Preview
 
-| Prototype View 1 | Prototype View 2 |
+| Hardware Prototype | Mobile Web Dashboard |
 |---|---|
-| ![Prototype 1](Screenshot_20261218-092643.jpg) | ![Prototype 2](Screenshot_20261218-092653.jpg) |
-
+| ![Hardware Prototype](Screenshot_20261218-092643.jpg) | ![Mobile Dashboard](Screenshot_20261231-121552.jpg) |
 
 ---
 
@@ -49,7 +48,8 @@ The **ESP32** continuously reads input signals from the LDR and IR sensors to au
 - [`Smart_Campus.ino`](Smart_Campus.ino) — Main ESP32 Arduino C++ source code
 - [`Screenshot_20261218-092643.jpg`](Screenshot_20261218-092643.jpg) — Hardware prototype view 1
 - [`Screenshot_20261218-092653.jpg`](Screenshot_20261218-092653.jpg) — Hardware prototype view 2
-
+- [`Screenshot_20261231-121552.jpg`](Screenshot_20261231-121552.jpg) — Local mobile web dashboard UI
+- 
 
 ---
 
