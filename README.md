@@ -13,11 +13,12 @@ An **ESP32-based Smart Campus prototype** built to demonstrate real-time automat
 
 ---
 
-## 📸 Dashboard Preview
+## 📸 Hardware Prototype Preview
 
-| Dashboard View 1 | Dashboard View 2 |
+| Prototype View 1 | Prototype View 2 |
 |---|---|
-| ![Dashboard 1](images/dashboard_1.jpg) | ![Dashboard 2](images/dashboard_2.jpg) |
+| ![Prototype 1](Screenshot_20261218-092643.jpg) | ![Prototype 2](Screenshot_20261218-092653.jpg) |
+
 
 ---
 
