@@ -1,60 +1,75 @@
-Smart Campus IoT Prototype
+# Smart Campus IoT Prototype 🏫⚡
 
-An ESP32-based Smart Campus prototype built to demonstrate automation and mobile control of campus facilities.
+An **ESP32-based Smart Campus prototype** built to demonstrate real-time automation, sensor integration, and local mobile web control of campus facilities.
 
-Features
+---
 
-- Automatic Street Lighting: LDR-based light detection.
-- Smart Gate: IR sensor-based entry detection with buzzer feedback.
-- Smart Classroom: Relay-based fan control and classroom light automation.
-- Dual Operating Modes: Automatic sensor mode and manual mobile control.
-- Mobile Dashboard: A locally hosted web dashboard accessible at "192.168.4.1".
+## ✨ Features
+- **Automatic Street Lighting:** LDR-based ambient light detection for automated street lights.
+- **Smart Gate:** IR sensor-based entry detection with instant buzzer feedback.
+- **Smart Classroom:** Relay-based fan control and classroom light automation.
+- **Dual Operating Modes:** Seamless switching between automatic sensor mode and manual mobile control.
+- **Mobile Dashboard:** Locally hosted web dashboard accessible via `192.168.4.1`.
 
-Hardware Components
+---
 
-- ESP32
-- LDR sensor
-- IR sensors
-- Relay module
-- Buzzer
-- LEDs
-- Breadboard and connecting wires
+## 📸 Dashboard Preview
 
-Software Used
+| Dashboard View 1 | Dashboard View 2 |
+|---|---|
+| ![Dashboard 1](images/dashboard_1.jpg) | ![Dashboard 2](images/dashboard_2.jpg) |
 
-- Arduino C++
-- ESP32 Wi-Fi Soft Access Point
-- WebServer library
-- HTML and CSS
+---
 
-How It Works
+## 🛠️ Hardware Components
+- **ESP32** Microcontroller
+- **LDR Sensor** (Light Dependent Resistor)
+- **IR Sensors**
+- **Relay Module**
+- **Buzzer & LEDs**
+- **Breadboard & Connecting Wires**
 
-The ESP32 reads sensor inputs and controls the connected devices automatically. Users can also connect their phone to the ESP32 Wi-Fi network and access the local dashboard through a browser.
+---
 
-Repository Structure
+## 💻 Software & Technologies Used
+- **Arduino C++**
+- **ESP32 Wi-Fi Soft Access Point (SoftAP)**
+- **WebServer Library**
+- **HTML & CSS** (Local Web UI)
 
-- "Smart_Campus.ino" — ESP32 source code
-- "README.md" — Project documentation
+---
 
-Learning Outcomes
+## ⚙️ How It Works
+The **ESP32** continuously reads input signals from the LDR and IR sensors to automate campus lights, fans, and gate alerts. Users can also connect their smartphones directly to the ESP32 Wi-Fi network (`192.168.4.1`) to monitor and manually control devices through a local web dashboard.
 
-- ESP32 programming
-- Sensor interfacing
-- Breadboard wiring and troubleshooting
-- Relay control
-- Local web dashboard development
+---
 
-Future Improvements
+## 📂 Repository Structure
+- [`Smart_Campus.ino`](Smart_Campus.ino) — Main ESP32 Arduino C++ source code
+- [`images/`](images/) — Mobile web dashboard interface screenshots
+- [`README.md`](README.md) — Project documentation
 
-- Additional sensors
-- Improved dashboard interface
-- More campus automation features
+---
 
-Project Status
+## 🎯 Learning Outcomes
+- ESP32 microcontroller programming & SoftAP networking
+- Analog and digital sensor interfacing (LDR, IR)
+- Breadboard circuit wiring and hardware troubleshooting
+- Relay switching control for AC/DC loads
+- Embedded local web dashboard development
 
-Working hardware prototype.
-## Project Demo
+---
 
-Watch the working Smart Campus prototype:
+## 🚀 Future Improvements
+- Integration of additional environmental and security sensors
+- Enhanced responsive dashboard UI/UX
+- Extended campus automation and energy-monitoring features
 
-[View Project Demo on LinkedIn](https://lnkd.in/p/d_pwDuHP)
+---
+
+## 📌 Project Status
+✅ **Working Hardware Prototype**
+
+## 🎥 Project Demo
+Watch the working Smart Campus prototype in action:  
+👉 [View Project Demo on LinkedIn](PASTE_YOUR_LINKEDIN_LINK_HERE)
