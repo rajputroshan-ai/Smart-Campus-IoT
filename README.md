@@ -73,4 +73,4 @@ The **ESP32** continuously reads input signals from the LDR and IR sensors to au
 
 ## 🎥 Project Demo
 Watch the working Smart Campus prototype in action:  
-👉 [View Project Demo on LinkedIn](PASTE_YOUR_LINKEDIN_LINK_HERE)
+👉 [View Project Demo on LinkedIn]( https://lnkd.in/p/d_pwDuHP)
