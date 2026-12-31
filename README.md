@@ -47,8 +47,9 @@ The **ESP32** continuously reads input signals from the LDR and IR sensors to au
 
 ## 📂 Repository Structure
 - [`Smart_Campus.ino`](Smart_Campus.ino) — Main ESP32 Arduino C++ source code
-- [`images/`](images/) — Mobile web dashboard interface screenshots
-- [`README.md`](README.md) — Project documentation
+- [`Screenshot_20261218-092643.jpg`](Screenshot_20261218-092643.jpg) — Hardware prototype view 1
+- [`Screenshot_20261218-092653.jpg`](Screenshot_20261218-092653.jpg) — Hardware prototype view 2
+
 
 ---
 
